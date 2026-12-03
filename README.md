@@ -63,12 +63,6 @@ jupyter lab notebook/
 Defterleri sırasıyla çalıştırın. Her defter kendi içinde açıklama hücreleriyle
 (bölüm başlıları ve yorumlarla) anlatılmıştır.
 
-## 🗺 Yol Haritası
-
-| Adım | Defter |
-|---|---|---|
-| 1. Keşifsel Veri Analizi (EDA) | `01_veri_analizi.ipynb` | 
-| 2. Veri Ön İşleme | `02_veri_onisleme.ipynb` | 
 
 ## 🗺 Yol Haritası
 
