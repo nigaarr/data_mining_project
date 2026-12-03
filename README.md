@@ -66,8 +66,8 @@ Defterleri sırasıyla çalıştırın. Her defter kendi içinde açıklama hüc
 
 ## 🗺 Yol Haritası
 
-| Adım | Defter | Durum |
+| Adım | Defter | Sorumlu Kişi |
 |---|---|---|
-| 1. Keşifsel Veri Analizi (EDA) | `01_veri_analizi.ipynb` | 🔄 Devam ediyor |
-| 2. Veri Ön İşleme | `02_veri_onisleme.ipynb` | 🔄 Devam ediyor |
+| 1. Keşifsel Veri Analizi (EDA) | `01_veri_analizi.ipynb` | Nigar Abdullayeva |
+| 2. Veri Ön İşleme | `02_veri_onisleme.ipynb` | Nigar Abdullayeva |
 
