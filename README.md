@@ -1,4 +1,4 @@
-# BSM461 Proje 1.A — Kredi Kartı Dolandırıcılık Analizi
+# BSM429 Proje 1.A — Kredi Kartı Dolandırıcılık Analizi
 
 > **BSM461** · Proje 1.A
 > Nigar Abdullayeva: **B231210561**
@@ -47,8 +47,8 @@ BSM461_Proje_1.A_B231210560/
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/nigaarr/BSM461_Proje_1.A_B231210560.git
-cd BSM461_Proje_1.A_B231210560
+git clone https://github.com/nigaarr/data_mining_project.git
+cd data_mining_project
 
 # 2. Sanal ortam oluşturun ve etkinleştirin
 python -m venv venv
