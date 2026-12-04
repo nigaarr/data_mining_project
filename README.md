@@ -30,9 +30,17 @@ BSM461_Proje_1.A_B231210560/
 ├── requirements.txt        
 ├── .gitignore
 ├── data/
-│   └── creditcard.csv      ← ham veri (Kaggle'dan indirilir, git'e eklenmez)
+    └── creditcard.csv      ← ham veri 
+    └── X_test_scaled.csv
+    └── X_train_scaled.csv
+    └── y_test.csv
+    └── y_train.csv
 └── notebook/
-    └── 01_veri_analizi_ve_onisleme.ipynb
+    └── 01_veri_analizi.ipynb
+    └── 02_veri_onisleme.ipynb
+    └── 03.ipynb
+    └── 04.ipynb
+    └── 05.ipynb
 ```
 
 ## 🚀 Kurulum
