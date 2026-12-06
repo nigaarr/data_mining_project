@@ -78,8 +78,7 @@ Defterleri sırasıyla çalıştırın. Her defter kendi içinde açıklama hüc
 |---|---|---|
 | 1. Keşifsel Veri Analizi (EDA) | `01_veri_analizi.ipynb` | Nigar Abdullayeva |
 | 2. Veri Ön İşleme | `02_veri_onisleme.ipynb` | Nigar Abdullayeva |
-| 3. Bir Denetimsiz Analiz| `03_bir_denetimsiz_analiz_olap_pivot.ipynb` | Javid Ahmadzada|
-| 4. Sınıflandırma Modellemesi | `04_siniflandirma_modelleri.ipynb` | Javid Ahmadzada |
-| 5. Değerlendirme ve Model Karşılaştırması | `05_degerlendirme_ve_karsilastirma.ipynb` | Javid Ahmadzada |
+| 3. Bir Denetimsiz Analiz| `03_denetimsiz_analiz_olap.ipynb` | Javid Ahmadzada|
+| 4. Sınıflandırma Modellemesi | `04_Siniflandirma.ipynb` | Javid Ahmadzada |
 
 
