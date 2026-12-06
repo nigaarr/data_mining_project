@@ -38,8 +38,8 @@ BSM461_Proje_1.A_B231210560/
 └── notebook/
     └── 01_veri_analizi.ipynb
     └── 02_veri_onisleme.ipynb
-    └── 03.ipynb
-    └── 04.ipynb
+    └── 03_denetimsiz_analiz_olap.ipynb
+    └── 04_Siniflandirma.ipynb
     └── 05.ipynb
 ```
 
