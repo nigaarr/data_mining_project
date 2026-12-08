@@ -1,0 +1,4 @@
+Yöntem,Yakalanan Fraud (TP),Kaçırılan Fraud (FN),Yanlış Alarm (FP),Precision,Recall (Duyarlılık),F1-Score,PR-AUC
+İstatistiksel Z-Skoru (|Z| > 3.5),77,18,652,0.1056241426611797,0.8105263157894737,0.18689320388349515,0.5716718841507938
+Isolation Forest (contamination=0.002),19,76,85,0.18269230769230768,0.2,0.19095477386934673,0.09655304278593405
+"Local Outlier Factor (LOF, n=30k eğitim)",0,95,103,0.0,0.0,0.0,0.007721857063511507
